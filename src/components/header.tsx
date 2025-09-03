@@ -6,11 +6,8 @@ export function Header() {
       <HandCoins className="h-10 w-10 text-primary" />
       <div>
         <h1 className="text-4xl font-headline font-bold tracking-tight text-foreground sm:text-5xl">
-          grama贷
+          Grama
         </h1>
-        <p className="text-sm text-muted-foreground sm:text-base">
-          (Village Credit)
-        </p>
       </div>
     </header>
   );

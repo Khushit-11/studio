@@ -11,7 +11,7 @@ export function AppFooter() {
 
   return (
     <footer className="py-6 text-center text-sm text-muted-foreground">
-      © {year} grama贷. All rights reserved.
+      © {year} Grama. All rights reserved.
     </footer>
   );
 }

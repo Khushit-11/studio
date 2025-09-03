@@ -4,7 +4,7 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'grama贷 (Village Credit)',
+  title: 'Grama',
   description: 'AI-enabled mobile loan underwriting for rural and semi-urban India.',
 };
 
